@@ -4,7 +4,7 @@
 
 ## 📖 1. GIỚI THIỆU ĐỀ TÀI
 
-* **Học phần:** Lập trình .NETTt
+* **Học phần:** Lập trình .NET
 * **Đề tài:** Xây dựng phần mềm quản lý cửa hàng thiết bị công nghệ (điện thoại, laptop, máy tính bảng, phụ kiện).
 * **Công nghệ:** C# Windows Forms kết nối SQL Server bằng ADO.NET.
 
